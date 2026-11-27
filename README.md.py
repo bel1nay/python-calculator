@@ -18,8 +18,11 @@ elif(islem=="*"):
     print(sonuc)
     
 elif(islem=="/"):
+     if sayi2 !=0
     sonuc=sayi1/sayi2
     print(sonuc)
+else:
+     print("Bir sayı sıfıra bölünemez!")
     
 else:
     print("Hatali giris yaptiniz")
